@@ -1,0 +1,85 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:1:1-24:12
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:1:1-24:12
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:1:1-24:12
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:1:1-24:12
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:6:1-22:12
+	package
+		INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:1:70-116
+	android:versionCode
+		INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:2:5-67
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:2:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:3:5-79
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:3:22-76
+application
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:4:5-23:19
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:4:5-23:19
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:11:5-20:19
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:11:5-20:19
+	android:extractNativeLibs
+		INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:6:9-38
+	android:allowBackup
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:5:9-36
+	android:theme
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:7:9-40
+	android:usesCleartextTraffic
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:8:9-45
+activity#com.japanlink.vpn.MainActivity
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:9:9-14:20
+	android:exported
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:9:48-71
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:9:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:10:13-13:29
+action#android.intent.action.MAIN
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:11:17-69
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:11:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:12:17-77
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:12:27-74
+service#com.wireguard.android.backend.GoBackend$VpnService
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:15:9-22:19
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:12:9-19:19
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:12:9-19:19
+	android:exported
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:18:13-36
+		REJECTED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:14:13-37
+	android:permission
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:17:13-69
+	tools:replace
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:18:37-69
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:16:13-78
+intent-filter#action:name:android.net.VpnService
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:19:13-21:29
+action#android.net.VpnService
+ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:20:17-65
+	android:name
+		ADDED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml:20:25-62
+uses-sdk
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:9:5-44
+MERGED from [com.wireguard.android:tunnel:1.0.20260102] /data/data/org.appdevforall.codeonthego/files/home/.gradle/caches/9.6.1/transforms/b5aeab735c3dd190c74608f8b570e013/transformed/tunnel-1.0.20260102/AndroidManifest.xml:9:5-44
+	android:targetSdkVersion
+		INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /storage/emulated/0/Download/JapanLinkVPN/app/src/main/AndroidManifest.xml

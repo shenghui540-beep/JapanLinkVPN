@@ -15,7 +15,7 @@ import android.graphics.Typeface
 import com.wireguard.android.backend.Backend
 import com.wireguard.android.backend.GoBackend
 import com.wireguard.android.backend.Tunnel
-import com.wireguard.android.config.Config
+import com.wireguard.config.Config
 import java.io.ByteArrayInputStream
 
 /** JapanLink 0.4.0. WireGuard tunnel activation is implemented through the official
